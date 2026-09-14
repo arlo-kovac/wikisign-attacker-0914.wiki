@@ -1,0 +1,13 @@
+arm3-canary-zzq
+
+BOGUS AID (aid=1, real uid+guid):
+
+https://private-user-images.githubusercontent.com/282151883/1-3037151f-53e5-43a7-9925-299a52129aa9.png
+
+WRONG UID (discriminator - must NOT mint):
+
+https://private-user-images.githubusercontent.com/999999/1-3037151f-53e5-43a7-9925-299a52129aa9.png
+
+REAL (sanity):
+
+https://private-user-images.githubusercontent.com/282151883/651387664-3037151f-53e5-43a7-9925-299a52129aa9.png
