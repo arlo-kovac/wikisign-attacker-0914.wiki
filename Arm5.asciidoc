@@ -1,0 +1,5 @@
+arm5-revoked-canary-zzq
+
+A REVOKED collaborator re-mints a credential for a private repo's attachment.
+
+https://private-user-images.githubusercontent.com/282151883/1-3037151f-53e5-43a7-9925-299a52129aa9.png
