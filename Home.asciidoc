@@ -1,0 +1,13 @@
+arm-canary-zzq-0914
+
+VICTIM asset (mrbenty-c, container now PRIVATE, attacker 404s on canonical route):
+
+![v](https://private-user-images.githubusercontent.com/309493868/651383241-aa5cd059-9761-4f93-b479-1db1f63cfd55.png)
+
+OWN asset (arlo-kovac, positive control - proves the rewriter fires at all):
+
+![o](https://private-user-images.githubusercontent.com/299529273/651384893-e233c704-a87f-4ce9-a863-ea7472d7a8bb.png)
+
+GARBAGE (negative control - must not be signed):
+
+![g](https://private-user-images.githubusercontent.com/99999999/12345678-aaaaaaaa-bbbb-4ccc-8ddd-eeeeeeeeeeee.png)
